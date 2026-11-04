@@ -1,0 +1,57 @@
+\begin{table}[p]
+\begin{singlespace}
+\centering
+\begin{minipage}{\linewidth}
+\raggedright\normalsize\itshape
+Note 1. DeepL was used for part of the translation, and GPT was used for language polishing. GPT was also used to develop some Python programs and R code for plotting.
+\end{minipage}
+\par\vspace{0.45\baselineskip}
+\captionsetup{labelsep=space,textfont=it,skip=6pt}
+\caption{Sample descriptive statistics}
+\label{tab:sample_descriptives}
+\footnotesize
+\renewcommand{\arraystretch}{1.05}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}Xrr@{}}
+\toprule
+Characteristic & $n$ / valid $N$ & \% or $M$ (SD) \\
+\midrule
+Videos & 400 & --- \\
+
+\addlinespace[0.45em]
+\multicolumn{3}{@{}l}{\textit{Content context}} \\
+Marriage and family      & 157 & 39.25 \\
+Violence and safety      & 125 & 31.25 \\
+Work and social roles    &  40 & 10.00 \\
+Gender norms and policy  &  78 & 19.50 \\
+
+\addlinespace[0.45em]
+\multicolumn{3}{@{}l}{\textit{Main narrative object (valid $N=399$)}} \\
+Women's experience       & 187 & 46.87 \\
+Men's experience         &  67 & 16.79 \\
+Gender relations         & 108 & 27.07 \\
+Institutions and society &  37 &  9.27 \\
+
+\addlinespace[0.45em]
+\multicolumn{3}{@{}l}{\textit{Video emotions (0--3)}} \\
+Anger   & 400 & 0.88 (1.05) \\
+Disgust & 400 & 0.70 (0.95) \\
+Fear    & 400 & 0.26 (0.62) \\
+Sadness & 400 & 0.63 (0.89) \\
+
+\addlinespace[0.45em]
+\multicolumn{3}{@{}l}{\textit{First-level comments}} \\
+Determinate comments     & 395,234 & 99.76 \\
+Incivil comments         &  19,738 &  4.99 \\
+Any hostility toward women & 3,867 & 0.98 \\
+Any hostility toward men   & 2,127 & 0.54 \\
+\bottomrule
+\end{tabularx}
+
+\smallskip
+\begin{minipage}{\linewidth}
+\footnotesize\itshape
+\textbf{Note.} Because Chinese media platforms regulate uncivil speech, the
+proportion of uncivil content appears somewhat lower than in Western countries.
+\end{minipage}
+\end{singlespace}
+\end{table}

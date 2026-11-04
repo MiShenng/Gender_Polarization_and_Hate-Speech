@@ -1,0 +1,45 @@
+profile = "pilot_v2"
+project_root = "../.."
+data_root = "../../data"
+timezone = "Asia/Taipei"
+headless = true
+request_interval_seconds = 5.0
+network_retries = 3
+navigation_timeout_seconds = 30
+response_wait_seconds = 8
+search_max_pages_per_term = 2
+search_max_results_per_term = 20
+smoke_max_results_per_term = 10
+smoke_terms = ["招聘性别歧视", "家务分工", "家暴", "性骚扰", "女性领导", "男女平等"]
+comment_max_pages_per_video = 0
+comment_max_unique_per_video = 500
+comment_pinned_policy = "include"
+idle_rounds = 3
+sample_size = 60
+pilot_screen_limit = 120
+formal_sample_size = 300
+formal_rule_frozen = false
+max_runtime_seconds = 7200
+seed = 20271008
+published_from_utc = "2025-09-30T16:00:00+00:00"
+published_before_utc = "2026-09-30T16:00:00+00:00"
+comment_published_from_utc = ""
+comment_published_before_utc = ""
+query_version = "2026-10-08-four-topics-60-v1"
+
+[keywords.main]
+labor__employment = ["招聘性别歧视", "同工同酬", "职业性别歧视", "女司机", "男护士"]
+labor__marriage_work = ["婚育歧视", "母职惩罚", "产假", "陪产假", "男女退休年龄"]
+labor__family = ["家务分工", "育儿分工", "全职妈妈", "全职爸爸", "男性养家压力"]
+violence__relationship = ["家暴", "男性被家暴", "女性被家暴", "亲密关系控制", "恋爱PUA"]
+violence__harassment = ["性骚扰", "男性遭受性骚扰", "职场性骚扰", "性侵", "性同意"]
+violence__victim_image = ["受害者有罪论", "完美受害者", "男性受害者", "裙底偷拍", "私密照泄露"]
+public__leadership = ["女性领导", "女性高管", "女性参政", "女性运动员待遇", "性别配额"]
+public__rights = ["女性权益", "男性权益", "女性话语权", "男性话语权", "男性困境"]
+public__space = ["女性优待", "男性优待", "女性专用空间", "女性专用车厢", "男女厕位比例"]
+culture__equality = ["男女平等", "女性主义", "女权", "男女对立", "性别刻板印象"]
+culture__marriage = ["彩礼", "恋爱AA", "冠姓权", "不婚不育", "离婚财产分割"]
+culture__body_roles = ["穿衣自由", "脱美役", "男子气概", "女性物化", "男性物化"]
+
+[keywords]
+discovery_enriched = ["重男轻女", "招生性别限制", "女性工程师", "男幼师", "丧偶式育儿", "家务劳动价值", "生育自主", "女性经济独立", "嫁妆", "婚房加名", "入赘", "择偶标准", "容貌焦虑", "男性身高焦虑", "男德", "女德", "性别认同", "跨性别", "性别表达", "性少数歧视"]

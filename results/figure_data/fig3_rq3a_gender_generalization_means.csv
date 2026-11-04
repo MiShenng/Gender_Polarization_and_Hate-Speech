@@ -1,0 +1,5 @@
+﻿gender_generalization_score,n_videos,n_det_comments,n_incivil_comments,n_gender_hostile_comments,within_incivil_gender_attack_pct,pooled_gender_hostility_pct,pooled_ci95_low_pct,pooled_ci95_high_pct,pooled_women_pct,pooled_men_pct,pooled_nongender_pct,video_mean_gender_hostility_pct,video_se_gender_hostility_pct,video_mean_women_pct,video_mean_men_pct,video_mean_nongender_pct
+0,134,114159,6038,922,15.27,0.808,0.512,1.271,0.519,0.295,4.31,1.044,0.119,0.714,0.343,5.547
+1,101,163313,9555,2667,27.91,1.633,0.906,2.927,1.148,0.498,4.003,0.901,0.139,0.522,0.385,2.577
+2,108,74521,1993,904,45.36,1.213,0.835,1.759,0.777,0.471,1.4,1.681,0.212,1.123,0.598,1.279
+3,57,43241,2152,1407,65.38,3.254,2.288,4.609,1.899,1.445,1.619,3.06,0.394,2.151,0.982,1.445
